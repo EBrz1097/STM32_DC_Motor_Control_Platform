@@ -1,0 +1,55 @@
+```gitignore
+# OS
+.DS_Store
+Thumbs.db
+
+# Build folders
+Debug/
+Release/
+build/
+Build/
+
+# Keil uVision
+*.uvguix.*
+*.uvoptx
+*.sln
+*.bak
+*.dep
+*.plg
+*.htm
+*.lnp
+*.map
+*.axf
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+*.crf
+*.lst
+*.tmp
+
+# User-specific files
+*.uvprojx.bak
+*.uvoptx.bak
+
+# CubeMX backup files
+*.ioc.bak
+*.mxproject.bak
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.temp
+*.tmp
+*.swp
