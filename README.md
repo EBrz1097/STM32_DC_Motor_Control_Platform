@@ -141,8 +141,10 @@ This significantly improved control quality at low RPM values and reduced unwant
 ## Position Control
 
 The position loop is implemented as a **P controller** that generates a speed command:
-```text
+~~~text
 position error -> target_rpm -> speed PI -> PWM + direction
+~~~
+
 
 ### Position Controller Behavior
 
